@@ -46,7 +46,7 @@ export function LoginScreen({
         <div className="flex items-center gap-2.5 whitespace-nowrap shrink-0">
           <span className="inline-flex h-10 w-10 items-center justify-center overflow-hidden rounded-full bg-white ring-2 ring-white/50 shadow-md">
             <img
-              src="/assets/aistudio/image_1ad11791.png"
+              src="/images/onedoor-logo.png"
               alt="1DOOR logo"
               referrerPolicy="no-referrer"
               className="h-full w-full object-cover object-center scale-110"

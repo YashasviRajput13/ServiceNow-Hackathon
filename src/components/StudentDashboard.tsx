@@ -89,7 +89,7 @@ export function StudentDashboard({
               aria-hidden="true"
             >
               <img
-                src="/assets/aistudio/image_94248f33.png"
+                src="/images/support-card-bg.png"
                 alt=""
                 referrerPolicy="no-referrer"
                 className="h-full w-full object-cover object-center opacity-25"
@@ -124,7 +124,7 @@ export function StudentDashboard({
               aria-hidden="true"
             >
               <img
-                src="/assets/aistudio/image_94248f33.png"
+                src="/images/support-card-bg.png"
                 alt=""
                 referrerPolicy="no-referrer"
                 className="h-full w-full object-cover object-center opacity-25"
@@ -159,7 +159,7 @@ export function StudentDashboard({
               aria-hidden="true"
             >
               <img
-                src="/assets/aistudio/image_94248f33.png"
+                src="/images/support-card-bg.png"
                 alt=""
                 referrerPolicy="no-referrer"
                 className="h-full w-full object-cover object-center opacity-25"

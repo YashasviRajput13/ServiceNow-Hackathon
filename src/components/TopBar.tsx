@@ -35,7 +35,7 @@ export function TopBar({
           >
             <span className="inline-flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border border-[#E3D9C8] bg-white shadow-xs">
               <img
-                src="/assets/aistudio/image_1ad11791.png"
+                src="/images/onedoor-logo.png"
                 alt="1DOOR logo"
                 referrerPolicy="no-referrer"
                 className="h-full w-full object-cover object-center scale-110"
