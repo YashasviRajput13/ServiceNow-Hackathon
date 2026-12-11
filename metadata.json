@@ -1,0 +1,8 @@
+{
+  "name": "OneDoor",
+  "description": "One front door for university student support triage, fixed-rule routing, and live request tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
