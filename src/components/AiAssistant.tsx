@@ -201,7 +201,7 @@ export function AiAssistant({
                 {msg.text}
               </div>
               <span className="mt-1 px-1 font-mono text-xs text-[#7A7064] tabular-nums">
-                {msg.role === 'student' ? DEMO_STUDENT.firstName : '1DOOR Assistant'} · {msg.time}
+                {msg.role === 'student' ? DEMO_STUDENT.firstName : 'SAHAARA Assistant'} · {msg.time}
               </span>
             </div>
           ))}

@@ -201,7 +201,7 @@ export default function App() {
       recommendedTeam: 'Campus Crisis Responder Team',
       nextStepTitle: 'Immediate human responder outreach',
       contactTime: 'Immediate (on-duty responder alerted)',
-      reason: 'Triggered directly from the OneDoor SOS screen.',
+      reason: 'Triggered directly from the SAHAARA SOS screen.',
       interimResources: [],
       status: 'Received',
       assignedStaffId: 'staff-1',
@@ -384,7 +384,7 @@ export default function App() {
       <footer className="border-t border-[#E3D9C8] bg-[#FBF8F2] px-4 py-4 pb-20 text-center text-xs text-[#6B6257] sm:pb-4">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 sm:flex-row">
           <p>This is a prototype with sample data.</p>
-          <p>1DOOR · Student Triage &amp; Routing Prototype</p>
+          <p>SAHAARA · Student Triage &amp; Routing Prototype</p>
         </div>
       </footer>
     </div>

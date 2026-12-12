@@ -133,7 +133,7 @@ export function SosScreen({
             className="inline-flex min-h-[44px] items-center gap-2 text-sm font-semibold text-[#544D44] hover:text-[#1F1D1A]"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
-            <span>Return to 1DOOR</span>
+            <span>Return to SAHAARA</span>
           </button>
           <span className="text-xs text-[#6B6257]">
             Real human support only · No automated chat

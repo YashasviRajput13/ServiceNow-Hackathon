@@ -31,17 +31,18 @@ export function TopBar({
             type="button"
             onClick={onGoHome}
             className="flex items-center gap-2.5 text-left text-xl font-bold tracking-tight text-[#1F1D1A] whitespace-nowrap shrink-0 rounded-lg py-1 pr-2 hover:text-[#0F6B5D] transition-colors"
-            aria-label={isLoggedIn ? '1DOOR landing page' : '1DOOR'}
+            aria-label={isLoggedIn ? 'SAHAARA landing page' : 'SAHAARA'}
           >
             <span className="inline-flex h-9 w-9 items-center justify-center overflow-hidden rounded-full border border-[#E3D9C8] bg-white shadow-xs">
               <img
-                src="/images/onedoor-logo.png"
-                alt="1DOOR logo"
+                src="/images/sahaara-logo.png"
+                alt="SAHAARA logo"
                 referrerPolicy="no-referrer"
                 className="h-full w-full object-cover object-center scale-110"
               />
             </span>
-            <span className="font-display font-extrabold italic tracking-tight">1DOOR</span>
+            <span className="font-display font-extrabold italic tracking-tight">SAHAARA</span>
+            <span className="hidden text-xs font-semibold text-[#6B6257] sm:inline">सहारा</span>
           </button>
 
           {/* Zone 2: Student / Staff role switch (requested at the top) */}

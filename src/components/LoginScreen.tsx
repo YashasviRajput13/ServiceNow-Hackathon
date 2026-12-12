@@ -8,7 +8,7 @@ interface LoginScreenProps {
   onOpenSos: () => void;
 }
 
-const HERO_IMAGE_PATH = '/src/assets/images/onedoor_mountain_sunrise_1797015049387.jpg';
+const HERO_IMAGE_PATH = '/src/assets/images/sahaara_mountain_sunrise.jpg';
 
 export function LoginScreen({
   openQueueCount,
@@ -46,15 +46,16 @@ export function LoginScreen({
         <div className="flex items-center gap-2.5 whitespace-nowrap shrink-0">
           <span className="inline-flex h-10 w-10 items-center justify-center overflow-hidden rounded-full bg-white ring-2 ring-white/50 shadow-md">
             <img
-              src="/images/onedoor-logo.png"
-              alt="1DOOR logo"
+              src="/images/sahaara-logo.png"
+              alt="SAHAARA logo"
               referrerPolicy="no-referrer"
               className="h-full w-full object-cover object-center scale-110"
             />
           </span>
           <span className="font-display text-xl font-extrabold italic tracking-tight text-white sm:text-2xl">
-            1DOOR
+            SAHAARA
           </span>
+          <span className="hidden text-xs font-semibold text-white/80 sm:inline">सहारा</span>
         </div>
 
         {/* Right floating actions */}
@@ -93,7 +94,7 @@ export function LoginScreen({
       <main className="relative z-10 mx-auto flex flex-1 w-full max-w-4xl flex-col items-center justify-center px-5 pb-24 pt-6 text-center sm:px-8 sm:pb-16">
         {/* Bold two-line display headline */}
         <h1 className="font-display text-5xl font-extrabold leading-[0.98] tracking-tight text-white drop-shadow-sm sm:text-7xl md:text-[84px]">
-          <span className="block">ONE DOOR.</span>
+          <span className="block">SAHAARA.</span>
           <span className="mt-1 block bg-gradient-to-r from-[#FF9F4A] via-[#FF7362] to-[#F25C78] bg-clip-text text-transparent">
             CALM SUPPORT.
           </span>
@@ -103,7 +104,7 @@ export function LoginScreen({
         <p className="mt-6 max-w-xl text-base font-medium leading-relaxed text-white/95 drop-shadow-xs sm:text-xl">
           Support built for students.
           <br />
-          1DOOR matches you to the right next step in minutes—never a three-week wait.
+          SAHAARA matches you to the right next step in minutes — never a three-week wait.
         </p>
 
         {/* Primary high-contrast rounded white CTA */}
