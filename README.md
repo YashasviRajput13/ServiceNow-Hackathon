@@ -52,7 +52,8 @@ Rather than simply creating another group-ordering interface, it focuses on **in
 
 ### Landing page
 <!-- IMAGE 2: Save as docs/screenshots/landing.png -->
-![SmartMatch landing page](docs/screenshots/landing.png)
+![SmartMatch landing page](<img width="1426" height="731" alt="Screenshot 2026-12-22 124652" src="https://github.com/user-attachments/assets/38158a5d-fed5-4dd4-bab2-c92efcf10e31" />
+)
 
 ### Compatible group matching
 <!-- IMAGE 3: Save as docs/screenshots/matching.png -->
